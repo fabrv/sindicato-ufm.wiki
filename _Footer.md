@@ -1,0 +1,1 @@
+Creemos que las personas son capaces de generar opiniones libres sin adoctrinamiento forzada y El Sindicato es una plataforma para poder exponer esas ideas.
