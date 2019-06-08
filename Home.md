@@ -1,1 +1,1 @@
-Welcome to the sindicato-ufm wiki!
+¡Bienvenidos al wiki del sindicato-ufm!
